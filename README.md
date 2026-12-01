@@ -1,6 +1,8 @@
+<div align="center">  
+ **Just show up**
+</div>
 <div align="center">
 
-  **Just show up**
 <img src="https://streak-stats.demolab.com?user=mildrette&theme=tokyonight&hide_border=true&background=00000000&stroke=0F3460&ring=16213E&fire=E94560&currStreakLabel=E94560" />
 <br/>
   
